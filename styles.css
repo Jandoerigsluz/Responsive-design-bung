@@ -1,0 +1,108 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  /* (1) Verwenden Sie display und flex-direction */
+  display: flex;
+  flex-direction: column;
+
+}
+
+.header,.footer {
+  height: 50px;
+  color: #ffffff;
+  background-color: #19002f;
+}
+
+.content {
+  /* (2) Verwenden Sie flex-grow  */
+  flex-grow: 1;
+  background-color: #f7f7f7;
+  color: rgb(39, 0, 55);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;    
+  justify-content: center;
+  margin: auto;
+  max-width: 600px;
+  font-size: 20p;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+
+  
+}
+
+.formular {
+  flex-grow: 1;
+  padding: 60px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+
+/* NEU: alles ab hier unten anfügen */
+
+
+.login-box {
+  background-color: #ffffff;
+  width: 360px;
+  padding: 40px 36px;
+  border: 2px solid #d0d0d0;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.login-box h2 {
+  margin-bottom: 28px;
+  font-size: 1.6rem;
+  color: #1a1a2e;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+form label {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 4px;
+  display: block;
+}
+
+form input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input:focus {
+  border-color: #0f3460;
+}
+
+form button {
+  margin-top: 8px;
+  padding: 12px;
+  background-color: #0f3460;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+
+form button:hover {
+  background-color: #e94560;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(233, 69, 96, 0.45);
+}
